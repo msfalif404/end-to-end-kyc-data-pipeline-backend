@@ -1,4 +1,4 @@
-# KYC Backend API
+# KYC Backend API FRONTEND PART: [KYC Frontend](https://github.com/msfalif404/end-to-end-kyc-data-pipeline-frontend)
 
 A high-performance FastAPI backend for the End-to-End KYC Data Pipeline. This system handles the core identity verification logic, including Optical Character Recognition (OCR), Face Matching, Liveness/Quality checks, and Data Persistence.
 
